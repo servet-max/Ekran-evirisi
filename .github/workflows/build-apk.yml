@@ -16,7 +16,7 @@ jobs:
 
       - name: Zip dosyasini ac
         
-        run: unzip -o "EkranCeviri_v3 (3).zip"
+        run: unzip -o "EkranCeviri_v3_fix (2).zip"
 
       - name: Java 17 kur
         uses: actions/setup-java@v4
